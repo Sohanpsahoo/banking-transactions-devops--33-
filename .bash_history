@@ -47,3 +47,6 @@ cat report.txt
 tar -czvf reports
 tar -czvf reports_backup.tar.gz reports
 ls
+cd /home/bank
+git init
+cd bank
